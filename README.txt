@@ -1,0 +1,1 @@
+Upload index.html and new-zealand-preview.jpg to the existing new-zealand-tour repository root. All website media is embedded. Images are AI-generated and upscaled, not native 4K photography. Audible autoplay depends on browser permission; first tap retries. Confirm music rights before publishing.
